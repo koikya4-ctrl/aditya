@@ -1,0 +1,6 @@
+{
+  "name": "9-AI App Store",
+  "description": "Zero-commission app marketplace featuring 9 automated AI supporters, an isolated payment and escrow vault, DigiLocker KYC compliance, staged 24-hour preview release, and 60-second RAM privacy shredding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
